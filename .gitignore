@@ -5,3 +5,6 @@ __pycache__/
 application.db
 applications.db
 prompts.json
+
+# JetBrains
+.idea/
